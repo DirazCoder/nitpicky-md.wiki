@@ -28,4 +28,4 @@ with itself. Pathological inputs stay linear. The README has the full story.
 **A note from the author:** this project took months of thinking and writing,
 so [temporal-fmt](https://github.com/DirazCoder/temporal-fmt) went quiet for
 a while — sorry for the very long wait on updates there. nitpicky-md is now
-finally done, so regular updates on temporal-fmt resume from here on.
+finally done, so regular updates on temporal-fmt resume from here on or maybe idk.
