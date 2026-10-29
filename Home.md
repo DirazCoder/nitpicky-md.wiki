@@ -25,6 +25,6 @@ with itself. Pathological inputs stay linear. The README has the full story.
 
 ---
 
-**A note from the author:** this project took months of thinking and writing, so [temporal-fmt](https://github.com/DirazCoder/temporal-fmt) went quiet for a while. Sorry for the long wait on updates there. nitpicky-md is finally done, so updates here probably won't be regular from now on. There's not much left to do.
+**A note from the author:** this project took months of thinking and writing, so [temporal-fmt](https://github.com/DirazCoder/temporal-fmt) went quiet for a while. Sorry for the long wait on updates there. nitpicky-md is finally done and will get regular updates, but temporal-fmt probably won't from here on. There's not much left to do on it.
 
 Please star the project! I used AI to help me understand how Markdown parsers work, and that led me to build this library. If you run into a bug, open an issue.
