@@ -22,9 +22,3 @@ Start here:
 Spec status: 652/652 CommonMark 0.31.2 examples, 23/23 GFM extension examples
 plus 28 edge cases from the prose where the reference implementation disagrees
 with itself. Pathological inputs stay linear. The README has the full story.
-
----
-
-**A note from the author:** this project took months of thinking and writing, so [temporal-fmt](https://github.com/DirazCoder/temporal-fmt) went quiet for a while. Sorry for the long wait on updates there. nitpicky-md is finally out and will get regular updates. temporal-fmt will probably only get occasional maintenance updates from here on, since there's nothing much left to add.
-
-Please star the project! I used AI to help me understand how Markdown parsers work, and that led me to build this library. If you run into a bug, open an issue.
